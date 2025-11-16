@@ -1,0 +1,17 @@
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\bin\Debug\net8.0-windows\ApprovalWinForms.exe
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\bin\Debug\net8.0-windows\ApprovalWinForms.deps.json
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\bin\Debug\net8.0-windows\ApprovalWinForms.runtimeconfig.json
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\bin\Debug\net8.0-windows\ApprovalWinForms.dll
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\bin\Debug\net8.0-windows\ApprovalWinForms.pdb
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.Form1.resources
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.csproj.GenerateResource.cache
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.AssemblyInfoInputs.cache
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.AssemblyInfo.cs
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.csproj.CoreCompileInputs.cache
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.sourcelink.json
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.dll
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\refint\ApprovalWinForms.dll
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.pdb
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ApprovalWinForms.genruntimeconfig.cache
+C:\Users\tipma\source\repos\ApprovalWinForms\ApprovalWinForms\obj\Debug\net8.0-windows\ref\ApprovalWinForms.dll
